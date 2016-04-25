@@ -55,5 +55,3 @@ grunt
 ```
 
 **但是提交时候一定不要把这个提交上去，切记，有merge权限的人也需要注意一定不要把改动merge进来。**
-
-fiddler的一些使用大家可以看下洪振全的写这个[Fiddler 配置](http://code.huawei.com/cloud-service-dev-team-devops/EC2_UI/wikis/Fiddler)
