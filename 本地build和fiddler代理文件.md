@@ -43,7 +43,7 @@ grunt
 
 安装最新版的[fiddler](http://www.telerik.com/download/fiddler)，打开fiddle监听http请求，在fiddler拦截到的请求中找到你需要代理的文件，在右侧AutoResponder中勾选Enable automatic response和Unmatched requestpassthrough,将左侧抓取到的清理里需要代理文件拖到右侧，在下面的选择框里选择find a file,找到你build后的文件，save下就代理成功了。
 
-![](http://code.huawei.com/cloud-service-dev-team-devops/EC2_UI/wikis/image/fiddler_set.png)
+
 
 
 注意：打包之前看下线上文件的时间戳，在gruntfile里的这个地方改下
