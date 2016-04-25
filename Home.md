@@ -1,1 +1,1 @@
-## Welcome to the learn-javascript wiki!
+# Welcome to the learn-javascript wiki!
