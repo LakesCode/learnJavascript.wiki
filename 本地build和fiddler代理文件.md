@@ -46,7 +46,6 @@ grunt
 ![](https://github.com/donghaitao/learn-javascript/blob/master/image/fiddler_set_03.png)
 ![](https://github.com/donghaitao/learn-javascript/blob/master/image/fiddler_set_04.png)
 ![](https://github.com/donghaitao/learn-javascript/blob/master/image/fiddler_set_09.png)
-![](http://hiphotos.baidu.com/baidu/pic/item/3b87e950352ac65c073311d6fcf2b21193138a64.png)
 
 注意：打包之前看下线上文件的时间戳，在gruntfile里的这个地方改下
 ```
