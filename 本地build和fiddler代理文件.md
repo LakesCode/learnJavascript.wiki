@@ -12,10 +12,10 @@ node -v
 npm的相关命令大家可以去这里看[npm帮助文档](https://docs.npmjs.com/cli/access)
 
 ### 2. 设置代理
-因为网络安全原因，需要设置下代理才能从npm上拉取到插件，就用自己的域账号：域密码就可以。proxynj.huawei.com、proxy.huawei.com、proxyhk.huawei.com中那个能用就设置那个，设置方法：在cmd里执行
+因为网络安全原因，需要设置下代理才能从npm上拉取到插件，就用自己的域账号：域密码就可以。proxynj.xxx.com、proxy.xxx.com、proxyhk.xxx.com中那个能用就设置那个，设置方法：在cmd里执行
 ```
-$ npm config set proxy http://域账号:域密码@proxynj.huawei.com:8080
-$ npm config set https-proxy http://域账号:域密码@proxynj.huawei.com:8080
+$ npm config set proxy http://域账号:域密码@proxynj.xxx.com:8080
+$ npm config set https-proxy http://域账号:域密码@proxynj.xxx.com:8080
 ```
 
 ### 3. grunt-cli安装
