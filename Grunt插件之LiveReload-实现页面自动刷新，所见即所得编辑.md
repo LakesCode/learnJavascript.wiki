@@ -17,3 +17,5 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
 执行命令：**npm install --save-dev grunt-contrib-watch connect-livereload**
 
 2. 安装浏览器插件：[Chrome LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei)
+
+3. 配置一个Web服务器（IIS/Apache），LiveReload需要在本地服务器环境下运行（对file:///文件路径支持并不是很好）。
