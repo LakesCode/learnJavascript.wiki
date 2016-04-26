@@ -132,3 +132,21 @@ module.exports = function(grunt) {
   grunt.registerTask('live', ['connect', 'watch']);
 };
   ```
+
+5. 执行：**grunt live**
+
+  看到如下提示，说明Web服务器搭建完成，并且开始监听任务：
+  Running "connect:livereload" (connect) task
+  Started connect web server on 127.0.0.1:8000.
+
+  Running "watch" task
+  Waiting...
+
+  注：执行该命令前，如果你有安装过LiveReload的浏览器插件，必须关闭。
+
+6. 打开我们的页面，例如：http://localhost:8000/ 或 http://127.0.0.1:8000/
+注：这里所打开的本地服务器地址，是我们刚才通过connect所搭建的静态文件服务器地址，而不是之前你用IIS或Apache自己搭建Web服务器地址。
+
+7. 开始体验吧。
+
+相关插件文档（GitHub）：
