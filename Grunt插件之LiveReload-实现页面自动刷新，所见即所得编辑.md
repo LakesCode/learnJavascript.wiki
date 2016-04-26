@@ -14,7 +14,7 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
 
 1. 需要安装2个插接件：grunt-contrib-watch、connect-livereload
 
-执行命令：**npm install --save-dev grunt-contrib-watch connect-livereload**
+  执行命令：**npm install --save-dev grunt-contrib-watch connect-livereload**
 
 2. 安装浏览器插件：[Chrome LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei)
 
