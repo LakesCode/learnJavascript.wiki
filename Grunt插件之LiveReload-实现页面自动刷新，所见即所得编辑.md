@@ -22,7 +22,7 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
 
 4. 修改Gruntfile.js文件：
 
-```
+  ```
 module.exports = function(grunt) {
   // 项目配置(任务配置)
   grunt.initConfig({
@@ -44,6 +44,6 @@ module.exports = function(grunt) {
   grunt.registerTask('live', ['watch']);
  
 };
-```
+  ```
 
-5. 执行：**grunt live**> 111
+5. 执行：**grunt live**
