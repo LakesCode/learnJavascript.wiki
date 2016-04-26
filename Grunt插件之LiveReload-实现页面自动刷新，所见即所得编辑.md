@@ -45,3 +45,5 @@ module.exports = function(grunt) {
  
 };
 ```
+
+5. 执行：**grunt live**
