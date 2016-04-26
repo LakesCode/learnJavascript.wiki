@@ -22,7 +22,8 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
 
 4. 修改Gruntfile.js文件：
 
-`module.exports = function(grunt) {
+```
+module.exports = function(grunt) {
   // 项目配置(任务配置)
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
@@ -42,4 +43,5 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
   // 自定义任务
   grunt.registerTask('live', ['watch']);
  
-};`
+};
+```
