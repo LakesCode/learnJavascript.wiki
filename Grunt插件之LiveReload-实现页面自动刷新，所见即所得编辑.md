@@ -150,3 +150,9 @@ module.exports = function(grunt) {
 7. 开始体验吧。
 
 相关插件文档（GitHub）：
+[grunt-contrib-watch](https://github.com/gruntjs/grunt-contrib-watch)
+[grunt-contrib-connect](https://github.com/gruntjs/grunt-contrib-connect)
+[connect-livereload](https://github.com/intesso/connect-livereload)
+
+参考资料：
+[Grunt by Example - A Tutorial for JavaScript's Task Runner](http://www.brianchu.com/blog/2013/07/11/grunt-by-example-a-tutorial-for-javascripts-task-runner/)
