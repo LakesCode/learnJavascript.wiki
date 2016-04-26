@@ -4,3 +4,16 @@ LiveReload会监控你指定的目录中文件，如果有文件被更改，它�
 
 **LiveReload安装前的准备工作：**
 安装**Node.js**和**Grunt**，如果第一次接触，可以参考：[Windows下安装Grunt的指南和相关说明](http://www.bluesdream.com/blog/windows-installs-the-grunt-and-instructions.html)，根据步骤操作，创建完package.json 和 Gruntfile.js这2个文件就行。
+
+接下来，开始配置**LiveReload**所需要的环境和相关插件。这里所提供的有两种安装方案，根据自己需求进行选择。
+
+**方案一：grunt-livereload + Chrome Plug-in**
+
+优点：安装、配置简单方便。
+缺点：需要配合指定的浏览器插件（Firefox也有相关插件，IE么你懂的）。
+
+1. 需要安装2个插接件：grunt-contrib-watch、connect-livereload
+
+执行命令：**npm install --save-dev grunt-contrib-watch connect-livereload**
+
+2. 安装浏览器插件：[Chrome LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei)
