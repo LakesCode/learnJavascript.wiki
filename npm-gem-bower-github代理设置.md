@@ -5,7 +5,7 @@
 ```
 npm config set proxy "http://域账号:密码@proxy.xxx.com:8080"
 
-npm config set https-proxy  "http://域账号:密码@proxyhk.xxx.com:8080"
+npm config set https-proxy  "http://域账号:密码@proxy.xxx.com:8080"
 
 npm config set registry "http://registry.npmjs.org"
 ```
@@ -39,6 +39,6 @@ gem source -r https://rubygems.org/
 ##### 4. github代理设置
 
 ```
-git config --global http.proxy http://域账号:密码@proxyhk.huawei.com:8080
+git config --global http.proxy http://域账号:密码@proxy.xxx.com:8080
 
 ```
