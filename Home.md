@@ -9,3 +9,5 @@
 [前端规范一](https://github.com/donghaitao/learn-javascript/wiki/%E5%89%8D%E7%AB%AF%E8%A7%84%E8%8C%83%E4%B8%80)
 
 [前端规范二](https://github.com/donghaitao/learn-javascript/wiki/%E5%89%8D%E7%AB%AF%E8%A7%84%E8%8C%83%E4%BA%8C)
+
+[](https://github.com/donghaitao/learn-javascript/wiki/git-squash-%E5%90%88%E5%B9%B6%E5%A4%9A%E4%B8%AAcommit%E6%96%B9%E6%B3%95)
