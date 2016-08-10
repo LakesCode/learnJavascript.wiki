@@ -1,4 +1,4 @@
-```一、BFC概念
+### 一、BFC概念
        首先我们看看w3c对BFC是怎么定义的:
        http://www.w3.org/TR/CSS2/visuren.html#block-formatting
 
